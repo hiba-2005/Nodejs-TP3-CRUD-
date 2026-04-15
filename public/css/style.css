@@ -1,0 +1,131 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  min-height: 100vh;
+  color: #1e293b;
+}
+
+/* NAVBAR */
+.navbar {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* TITRES */
+h1 {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* TABLE */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+}
+
+.table thead {
+  background: linear-gradient(135deg, #1e293b, #334155);
+  color: white;
+}
+
+.table th {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* LIGNES HOVER */
+.table-hover tbody tr:hover {
+  background-color: #f1f5f9;
+  transition: 0.3s;
+}
+
+/* BOUTONS */
+.btn {
+  border-radius: 8px;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* COULEURS PERSONNALISÉES */
+.btn-info {
+  background-color: #06b6d4;
+  border: none;
+}
+
+.btn-warning {
+  background-color: #facc15;
+  border: none;
+  color: black;
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  border: none;
+}
+
+/* CARDS */
+.card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* FORM */
+input,
+textarea {
+  border-radius: 10px !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2) !important;
+}
+
+/* FOOTER */
+footer {
+  font-size: 0.9rem;
+  background: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* ESPACEMENT */
+.container {
+  margin-top: 20px;
+}
+
+/* TABLE RESPONSIVE */
+.table-responsive {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ANIMATION */
+.btn,
+.table,
+.card {
+  transition: all 0.3s ease;
+}

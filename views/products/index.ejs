@@ -1,0 +1,47 @@
+<div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+  <h1 class="mb-0">Liste des produits</h1>
+  <a href="/products/create" class="btn btn-primary">Ajouter un produit</a>
+</div>
+
+<% if (!products || products.length === 0) { %>
+  <div class="alert alert-info">Aucun produit disponible.</div>
+<% } else { %>
+  <div class="table-responsive shadow-sm rounded">
+    <table class="table table-striped table-hover align-middle mb-0">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Nom</th>
+          <th>Prix</th>
+          <th>Description</th>
+          <th>Date de création</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% products.forEach(product => { %>
+          <tr>
+            <td><%= product.id %></td>
+            <td><%= product.name %></td>
+            <td><%= Number(product.price).toFixed(2) %> €</td>
+            <td><%= product.description || "Aucune description" %></td>
+            <td><%= new Date(product.created_at).toLocaleDateString() %></td>
+            <td>
+              <a href="/products/<%= product.id %>" class="btn btn-sm btn-info text-white">Voir</a>
+              <a href="/products/edit/<%= product.id %>" class="btn btn-sm btn-warning">Modifier</a>
+              <form action="/products/<%= product.id %>/delete" method="POST" class="d-inline">
+                <button
+                  type="submit"
+                  class="btn btn-sm btn-danger"
+                  onclick="return confirm('Êtes-vous sûr de vouloir supprimer ce produit ?')"
+                >
+                  Supprimer
+                </button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+<% } %>
